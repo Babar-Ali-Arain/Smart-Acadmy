@@ -1,0 +1,6 @@
+{
+  "name": "Smart Academy — Khairpur Mir's",
+  "description": "Smart Academy at Civic Center 2nd Floor, Khairpur Mir's offering DIT, CIT, and OAT IT courses with December Cultural Discount.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
